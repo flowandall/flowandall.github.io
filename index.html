@@ -3406,5 +3406,16 @@ AI 생성물에 카피라이트를 기재해서 업로드 하는 건 NG
   })();
 })();
 </script>
+<style>
+.lih-root { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.lih-root input, .lih-root textarea { -webkit-user-select: text; user-select: text; }
+.lih-root img { -webkit-user-drag: none; -webkit-touch-callout: none; }
+</style>
+<script>
+/* 우클릭 · 드래그 저장 막기 (입력칸과 버튼은 그대로) */
+['contextmenu', 'dragstart'].forEach(function (n) {
+  document.addEventListener(n, function (e) { if (!(e.target.closest && e.target.closest('input, textarea'))) e.preventDefault(); });
+});
+</script>
 </body>
 </html>
